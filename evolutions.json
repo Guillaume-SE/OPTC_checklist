@@ -7412,6 +7412,16 @@
 			"4672-skull"
 		]
 	},
+	"4685": {
+		"evolution": 4686,
+		"evolvers": [
+			"4686-skull",
+			"4686-skull",
+			"4686-skull",
+			"4686-skull",
+			"4686-skull"
+		]
+	},
 	"5013": {
 		"evolution": 5014,
 		"evolvers": [118, 86, 266, 302, 267]
