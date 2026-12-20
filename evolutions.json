@@ -4678,6 +4678,16 @@
 		"evolution": 2603,
 		"evolvers": [118, 104, 103, 94, 267]
 	},
+	"2603": {
+		"evolution": 4694,
+		"evolvers": [
+			"4694-skull",
+			"4694-skull",
+			"4694-skull",
+			"skullINT",
+			"skullPSY"
+		]
+	},
 	"2604": {
 		"evolution": 2605,
 		"evolvers": [266, 89, 95, 300, 100]
